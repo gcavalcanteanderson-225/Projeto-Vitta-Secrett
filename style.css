@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fffafc;
+  color: #333;
+}
+
+header {
+  background-color: #f8a5c2;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+header h1 {
+  font-size: 1.8rem;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: 500;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* LOGIN */
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #f8a5c2, #fad0c4);
+}
+
+.login-container {
+  background-color: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.login-container h1 {
+  margin-bottom: 20px;
+  color: #f2789f;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 10px;
+  background-color: #f2789f;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.login-container button:hover {
+  background-color: #e06b8a;
+}
+
+.creditos {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #888;
+}
+
+/* GALERIA */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.produto {
+  background-color: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.produto:hover {
+  transform: scale(1.03);
+}
+
+.produto img {
+  width: 100%;
+  height: 280px;              /* Altura fixa para manter grade organizada */
+  object-fit: contain;        /* Mostra a imagem inteira sem cortar */
+  object-position: center;    /* Centraliza a imagem */
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background-color: #fff7fa;  /* Fundo suave para quando a imagem for menor */
+  display: block;
+}
+
+.produto h2 {
+  font-size: 1rem;
+  margin: 10px 0 5px;
+  color: #f2789f;
+}
+
+.produto p {
+  font-weight: bold;
+  color: #555;
+}
+
+.busca {
+    background-color: #e7a5ba;
+}
